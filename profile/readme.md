@@ -1,8 +1,8 @@
-<a href="https://uno.engineering">
+<a href="https://run.uno">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./og.png">
-    <img src="./og.gif" alt="Uno: Your team’s software factory. Works with Claude, ChatGPT, Cursor, Gemini, Kimi" width="100%">
+    <img src="./og.gif" alt="Uno: Your team’s autonomous software engineer" width="100%">
   </picture>
 </a>
 
-Uno - Your team's software factory
+Uno - Your team's autonomous software engineer
